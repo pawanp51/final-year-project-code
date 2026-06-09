@@ -1,0 +1,9 @@
+{
+  "expo": {
+    "name": "RealtimeFitClient",
+    "slug": "realtime-fit-client",
+    "version": "1.0.0",
+    "scheme": "realtimefit",
+    "platforms": ["android", "ios", "web"]
+  }
+}
